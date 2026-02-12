@@ -1,0 +1,31 @@
+﻿# Python / virtualenv
+.venv/
+venv/
+**/.venv/
+**/venv/
+
+# Build artifacts
+build/
+dist/
+project/build/
+project/dist/
+
+# Runtime outputs
+out/
+project/out/
+*.xlsx
+*.csv
+
+# Python cache
+__pycache__/
+**/__pycache__/
+*.pyc
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Optional local sample PDFs (uncomment to ignore)
+# *.pdf
